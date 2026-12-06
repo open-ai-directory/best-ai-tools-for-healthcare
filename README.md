@@ -48,6 +48,7 @@
 - **[Corti](https://www.corti.ai)** — API/agent platform offering speech-to-text, coding, and note-generation building blocks for healthcare software vendors. `Freemium`
 - **[DeepScribe](https://www.deepscribe.ai)** — Ambient scribe and pre-visit summary tool focused on oncology and specialty practices, integrating with OncoEMR and Epic. `Paid (enterprise/custom pricing)`
 - **[Dragon Copilot (Nuance DAX)](https://www.nuance.com/healthcare/dragon-ai-clinical-solutions/dragon-copilot.html)** — Microsoft-owned ambient documentation and dictation tool merging DAX and Dragon Medical One for Epic-based clinicians. `Paid (enterprise/custom pricing)`
+- **[Ease Health AI Scribe](https://easehealth.com/products/ehr)** — An EHR add-on that drafts clinical documentation for behavioral health and substance use treatment teams to review before signing. `Paid` (enterprise/custom pricing)
 - **[Freed](https://www.getfreed.ai)** — AI scribe, coding assistant, and front-desk tool for independent clinics and small practices, used by 26,000+ clinicians. `Paid`
 - **[Nabla](https://www.nabla.com)** — Ambient documentation, dictation, and ICD-10/E&M coding-suggestion tool integrated with Epic and other EHRs at 130+ organizations. `Paid (enterprise/custom pricing)`
 - **[Suki](https://www.suki.ai)** — AI voice assistant generating clinical notes, orders, and billing codes for physicians across 100+ specialties at 400+ health systems. `Paid (enterprise/custom pricing)`
