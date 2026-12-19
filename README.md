@@ -83,6 +83,7 @@
 *Conversational AI that handles scheduling, intake, and routine patient questions so front-desk and call-center staff don't have to.*
 
 - **[Cured](https://www.cured.health/)** — Healthcare CRM (now part of Innovaccer) using propensity scoring for personalized patient outreach at systems like UCHealth. `Paid (enterprise/custom pricing)`
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — Multilingual medical Q&A, 5 clinical SKILL.md agent skills, zero-auth MCP server, and 16 WHO Asia-Pacific health calculators. `Free`
 - **[Hyro](https://www.hyro.ai/)** — Conversational AI agents for scheduling, prescription refills, and FAQs used by 45+ health systems and payers. `Paid (enterprise/custom pricing)`
 - **[Notable](https://www.notablehealth.com/)** — AI and RPA platform automating patient intake, registration, and pre-visit forms for health systems like Intermountain and Trinity Health. `Paid (enterprise/custom pricing)`
 - **[Orbita](https://orbita.ai/)** — HIPAA-compliant conversational AI platform for voice/chat patient engagement, used by Mass General Brigham and Mayo Clinic. `Paid (enterprise/custom pricing)`
